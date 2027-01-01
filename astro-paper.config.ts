@@ -23,10 +23,10 @@ export default defineAstroPaperConfig({
   features: {
     lightAndDarkMode: true,
     dynamicOgImage: true,
-    showArchives: true,
+    showArchives: false,
     showBackButton: true,
     editPost: { enabled: false },
-    search: "pagefind",
+    search: false,
     toc: true,
   },
   socials: [],
